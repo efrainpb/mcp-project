@@ -1,0 +1,21 @@
+{
+  "name": "compound-engineering-flow",
+  "description": "POC Claude Code plugin with an architecture review workflow and starter resources for expanding an engineering plugin.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Every",
+    "email": "[email protected]"
+  },
+  "homepage": "https://github.com/EveryInc/compound-engineering-plugin",
+  "repository": "https://github.com/EveryInc/compound-engineering-plugin",
+  "license": "MIT",
+  "keywords": [
+    "engineering-workflows",
+    "architecture-review",
+    "hexagonal-architecture",
+    "ddd",
+    "event-driven",
+    "claude-code",
+    "poc"
+  ]
+}
