@@ -1,6 +1,6 @@
 {
-  "name": "compound-engineering-flow",
-  "description": "POC Claude Code plugin with an architecture review workflow and starter resources for expanding an engineering plugin.",
+  "name": "engineering-flows",
+  "description": "POC Claude Code plugin with an architecture review workflow and starter resources for expanding engineering process plugins.",
   "version": "0.1.0",
   "author": {
     "name": "Every",

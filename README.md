@@ -1,20 +1,23 @@
-# compound-engineering-flow
+# mcp-project
 
-Minimal Claude Code plugin POC based on an existing engineering plugin structure, but stripped down to:
+Minimal Claude Code plugin workspace organized by `plugins/`.
 
-- one skill: `architecture-review`
-- one resource pointer: `resources/compound-engineering-plugin`
+Current plugin:
+
+- `plugins/engineering-flows`
 
 ## Structure
 
 ```text
-.claude-plugin/plugin.json
-skills/architecture-review/SKILL.md
-resources/compound-engineering-plugin/README.md
+plugins/
+  engineering-flows/
+    .claude-plugin/plugin.json
+    skills/architecture-review/SKILL.md
+    resources/compound-engineering-plugin/README.md
 ```
 
 ## Notes
 
-- The plugin name is `compound-engineering-flow`.
-- The `architecture-review` skill is adapted into a generic backend architecture review workflow.
+- The plugin name is `engineering-flows`.
+- The `architecture-review` skill is the current POC entrypoint.
 - The resource directory is a local placeholder for `EveryInc/compound-engineering-plugin`.
